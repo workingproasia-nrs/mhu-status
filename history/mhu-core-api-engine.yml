@@ -1,7 +1,7 @@
 url: https://meonghideunguniverse.com/api/keep-alive?secret=$KEEP_ALIVE_SECRET
-status: up
-code: 200
-responseTime: 375
-lastUpdated: 2026-12-01T11:17:34.642Z
+status: down
+code: 504
+responseTime: 55380
+lastUpdated: 2026-12-02T09:26:02.287Z
 startTime: 2026-04-28T05:52:22.792Z
 generator: Upptime <https://github.com/upptime/upptime>
