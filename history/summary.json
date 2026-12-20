@@ -4,17 +4,17 @@
     "url": "https://meonghideunguniverse.com",
     "icon": "https://icons.duckduckgo.com/ip3/meonghideunguniverse.com.ico",
     "slug": "mhu-website",
-    "status": "down",
-    "uptime": "94.15%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "75.21%",
-    "uptimeMonth": "76.13%",
-    "uptimeYear": "94.15%",
-    "time": 1231,
-    "timeDay": 739,
-    "timeWeek": 797,
-    "timeMonth": 10286,
-    "timeYear": 1231,
+    "status": "up",
+    "uptime": "94.08%",
+    "uptimeDay": "82.97%",
+    "uptimeWeek": "72.83%",
+    "uptimeMonth": "75.58%",
+    "uptimeYear": "94.08%",
+    "time": 1230,
+    "timeDay": 715,
+    "timeWeek": 786,
+    "timeMonth": 10019,
+    "timeYear": 1230,
     "dailyMinutesDown": {
       "2026-07-31": 81,
       "2026-08-01": 112,
@@ -81,7 +81,7 @@
       "2026-12-16": 341,
       "2026-12-18": 285,
       "2026-12-19": 306,
-      "2026-12-20": 5
+      "2026-12-20": 245
     }
   },
   {
@@ -89,16 +89,16 @@
     "url": "https://meonghideunguniverse.com/api/keep-alive?secret=$KEEP_ALIVE_SECRET",
     "icon": "https://icons.duckduckgo.com/ip3/meonghideunguniverse.com.ico",
     "slug": "mhu-core-api-engine",
-    "status": "down",
-    "uptime": "94.03%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "75.50%",
-    "uptimeMonth": "76.25%",
-    "uptimeYear": "94.03%",
+    "status": "up",
+    "uptime": "93.96%",
+    "uptimeDay": "83.30%",
+    "uptimeWeek": "73.12%",
+    "uptimeMonth": "75.70%",
+    "uptimeYear": "93.96%",
     "time": 886,
-    "timeDay": 376,
-    "timeWeek": 421,
-    "timeMonth": 7072,
+    "timeDay": 391,
+    "timeWeek": 419,
+    "timeMonth": 6876,
     "timeYear": 886,
     "dailyMinutesDown": {
       "2026-07-27": 147,
@@ -169,7 +169,7 @@
       "2026-12-16": 336,
       "2026-12-18": 280,
       "2026-12-19": 301,
-      "2026-12-20": 0
+      "2026-12-20": 240
     }
   }
 ]
