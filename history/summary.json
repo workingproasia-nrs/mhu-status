@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/meonghideunguniverse.com.ico",
     "slug": "mhu-website",
     "status": "down",
-    "uptime": "94.11%",
-    "uptimeDay": "82.63%",
-    "uptimeWeek": "72.78%",
-    "uptimeMonth": "75.57%",
-    "uptimeYear": "94.11%",
+    "uptime": "94.09%",
+    "uptimeDay": "76.99%",
+    "uptimeWeek": "71.97%",
+    "uptimeMonth": "75.39%",
+    "uptimeYear": "94.09%",
     "time": 1230,
     "timeDay": 690,
     "timeWeek": 786,
@@ -81,7 +81,7 @@
       "2026-12-18": 285,
       "2026-12-19": 306,
       "2026-12-20": 245,
-      "2026-12-21": 5
+      "2026-12-21": 86
     }
   },
   {
@@ -90,11 +90,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/meonghideunguniverse.com.ico",
     "slug": "mhu-core-api-engine",
     "status": "down",
-    "uptime": "93.99%",
-    "uptimeDay": "83.30%",
-    "uptimeWeek": "73.11%",
-    "uptimeMonth": "75.70%",
-    "uptimeYear": "93.99%",
+    "uptime": "93.97%",
+    "uptimeDay": "77.66%",
+    "uptimeWeek": "72.31%",
+    "uptimeMonth": "75.52%",
+    "uptimeYear": "93.97%",
     "time": 886,
     "timeDay": 406,
     "timeWeek": 419,
@@ -170,7 +170,7 @@
       "2026-12-18": 280,
       "2026-12-19": 301,
       "2026-12-20": 240,
-      "2026-12-21": 0
+      "2026-12-21": 81
     }
   }
 ]
